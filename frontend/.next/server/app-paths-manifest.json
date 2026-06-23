@@ -1,0 +1,14 @@
+{
+  "/_not-found": "app/_not-found.js",
+  "/forgot-password/page": "app/forgot-password/page.js",
+  "/login/page": "app/login/page.js",
+  "/register/page": "app/register/page.js",
+  "/page": "app/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/albums/page": "app/albums/page.js",
+  "/albums/[id]/page": "app/albums/[id]/page.js",
+  "/dashboard/favorites/page": "app/dashboard/favorites/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/shared/page": "app/shared/page.js",
+  "/shared/[token]/page": "app/shared/[token]/page.js"
+}
